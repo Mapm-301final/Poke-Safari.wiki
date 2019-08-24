@@ -9,4 +9,5 @@ _As you plan your project, define your user stories and corresponding features. 
 
 # Our User Story
 As a user, I want to search anywhere in the world and generate a Pokemon based on current weather conditions. I want to save & catalog the creatures I have discovered and access them at a future date. 
+
 _Stretch: As a user, I want to be able to battle these pokemon with favorites I have saved in my database_
